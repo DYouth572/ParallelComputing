@@ -1,0 +1,47 @@
+# ==============================================================================
+# Git Ignore Configuration - Parallel Computing Project
+# ==============================================================================
+
+# Image files
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.gif
+*.webp
+*.tiff
+*.ico
+
+# Keep benchmark charts in results directory
+!results/*.png
+
+# Dataset directories & archives
+archive/
+archive.zip
+dataset/
+datasets/
+data/
+
+# Python artifacts & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.env
+.venv
+env/
+venv/
+
+# MS Office lock & temporary files
+~$*
+*.tmp
+*.temp
+*_backup.pptx
+
+
+# Build and compiler artifacts
+*.exp
+*.lib
+*.obj
+*.pdb
+*.ilk
